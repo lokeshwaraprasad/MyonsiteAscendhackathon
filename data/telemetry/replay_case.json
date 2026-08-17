@@ -1,0 +1,45 @@
+{
+  "replay_timestamp": "2026-08-17T12:00:00Z",
+  "events": [
+    {
+      "vessel_id": "VESSEL001",
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "timestamp": "2026-08-17T10:00:00Z",
+      "source": "AIS",
+      "speed_knots": 12.0
+    },
+    {
+      "vessel_id": "VESSEL001",
+      "latitude": 13.0830,
+      "longitude": 80.2710,
+      "timestamp": "2026-08-17T10:05:00Z",
+      "source": "AIS",
+      "speed_knots": 11.0
+    },
+    {
+      "vessel_id": "VESSEL001",
+      "latitude": 13.0820,
+      "longitude": 80.2700,
+      "timestamp": "2026-08-17T10:02:00Z",
+      "source": "satellite",
+      "speed_knots": 10.5
+    },
+    {
+      "vessel_id": "VESSEL002",
+      "latitude": 13.0200,
+      "longitude": 80.2200,
+      "timestamp": "2026-08-17T09:30:00Z",
+      "source": "AIS",
+      "speed_knots": 8.0
+    },
+    {
+      "vessel_id": "VESSEL003",
+      "latitude": 13.0850,
+      "longitude": 80.2750,
+      "timestamp": "2026-08-17T10:15:00Z",
+      "source": "manual",
+      "speed_knots": 5.0
+    }
+  ]
+}

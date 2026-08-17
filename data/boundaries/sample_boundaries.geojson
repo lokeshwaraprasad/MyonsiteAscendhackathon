@@ -1,0 +1,113 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "boundary_id": "PORT_001",
+        "name": "Chennai Port Authority Zone",
+        "jurisdiction": "Port Authority",
+        "priority": 10,
+        "source": "Port Authority",
+        "rule_type": "No Anchoring",
+        "rule_description": "Anchoring prohibited within port jurisdiction without explicit permission.",
+        "valid_from": "2020-01-01T00:00:00Z",
+        "valid_to": "2030-12-31T23:59:59Z"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[80.26, 13.07], [80.29, 13.07], [80.29, 13.10], [80.26, 13.10], [80.26, 13.07]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "boundary_id": "REGIONAL_001",
+        "name": "Regional Transit Corridor",
+        "jurisdiction": "Regional Council",
+        "priority": 5,
+        "source": "Regional Council",
+        "rule_type": "Permitted Transit",
+        "rule_description": "Vessels may transit through regional corridor at moderate speed.",
+        "valid_from": "2020-01-01T00:00:00Z",
+        "valid_to": "2030-12-31T23:59:59Z"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[80.25, 13.06], [80.30, 13.06], [80.30, 13.11], [80.25, 13.11], [80.25, 13.06]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "boundary_id": "FISHING_001",
+        "name": "No Fishing Reserve",
+        "jurisdiction": "Regional Council",
+        "priority": 8,
+        "source": "Regional Council",
+        "rule_type": "No Fishing",
+        "rule_description": "Commercial fishing prohibited in marine reserve.",
+        "valid_from": "2020-01-01T00:00:00Z",
+        "valid_to": "2030-12-31T23:59:59Z"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[80.20, 13.00], [80.24, 13.00], [80.24, 13.04], [80.20, 13.04], [80.20, 13.00]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "boundary_id": "SPEED_001",
+        "name": "Speed Restricted Channel",
+        "jurisdiction": "Port Authority",
+        "priority": 7,
+        "source": "Port Authority",
+        "rule_type": "Speed Limit",
+        "rule_description": "Maximum speed 10 knots in channel approach.",
+        "valid_from": "2020-01-01T00:00:00Z",
+        "valid_to": "2030-12-31T23:59:59Z"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[80.27, 13.08], [80.28, 13.08], [80.28, 13.09], [80.27, 13.09], [80.27, 13.08]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "boundary_id": "EXPIRED_001",
+        "name": "Expired Restricted Zone",
+        "jurisdiction": "UN Convention",
+        "priority": 3,
+        "source": "UN Convention",
+        "rule_type": "Restricted Zone",
+        "rule_description": "Expired boundary for testing temporal validity.",
+        "valid_from": "2018-01-01T00:00:00Z",
+        "valid_to": "2019-12-31T23:59:59Z"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[80.26, 13.082], [80.28, 13.082], [80.28, 13.085], [80.26, 13.085], [80.26, 13.082]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "boundary_id": "FUTURE_001",
+        "name": "Future Environmental Zone",
+        "jurisdiction": "UN Convention",
+        "priority": 6,
+        "source": "UN Convention",
+        "rule_type": "Restricted Zone",
+        "rule_description": "Future boundary not yet active.",
+        "valid_from": "2030-01-01T00:00:00Z",
+        "valid_to": "2040-12-31T23:59:59Z"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[80.26, 13.082], [80.28, 13.082], [80.28, 13.085], [80.26, 13.085], [80.26, 13.082]]]
+      }
+    }
+  ]
+}
